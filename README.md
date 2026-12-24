@@ -155,6 +155,7 @@
 | [0189-rotate-array](https://github.com/saisuryavinay/leetcode-problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/saisuryavinay/leetcode-problems/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/saisuryavinay/leetcode-problems/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/saisuryavinay/leetcode-problems/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/saisuryavinay/leetcode-problems/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/saisuryavinay/leetcode-problems/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/saisuryavinay/leetcode-problems/tree/master/0371-sum-of-two-integers) |
@@ -791,4 +792,8 @@
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/saisuryavinay/leetcode-problems/tree/master/0334-increasing-triplet-subsequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/saisuryavinay/leetcode-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
